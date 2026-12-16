@@ -281,6 +281,22 @@ The requirements.txt file defines Python dependencies.
 The .gitignore file excludes unnecessary local files and directories from version control.
 
 ## 13. Testing and Validation
+### Testing Resources
+
+The following CSV files are used for application testing:
+
+| Test File | Purpose |
+|---|---|
+| invalid_test.csv | Invalid dataset structure testing |
+| missing_test.csv | Missing value handling testing |
+| duplicate_test.csv | Duplicate record handling testing |
+
+Detailed test cases and their verification status are maintained in the Testing Results document.
+
+- Testing_Results.md
+- Testing_Results.pdf
+
+The original developer activity dataset remains unchanged during testing. Final error-handling results must be confirmed before submission.
 
 The following dashboard features have undergone initial functional checks:
 
