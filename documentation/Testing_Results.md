@@ -17,11 +17,10 @@ The objective of testing is to verify dataset quality, analytical accuracy, dash
 | TC07 | Duplicate Records Check | Zero duplicate records | Passed |
 | TC08 | Dataset Size | 150 records | Passed |
 | TC09 | Dataset Columns | 8 columns | Passed |
-| TC10 | Analytical Calculations | Accurate metrics | Pending Confirmation |
-| TC11 | Invalid CSV Upload | Appropriate error message | Pending Confirmation |
-| TC12 | Missing Data Handling | Safe handling of missing values | Pending Confirmation |
+| TC10 | Analytical Calculations | Correct dashboard summary metrics | Passed |
+| TC11 | Invalid CSV Upload | Appropriate error message | Passed |
+| TC12 | Missing Data Handling | Missing data upload without crash | Passed |
 | TC13 | Duplicate Data Handling | Correct duplicate handling | Pending Confirmation |
-
 ## 3. Dataset Validation
 
 - Total Records: 150

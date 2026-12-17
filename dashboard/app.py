@@ -35,7 +35,7 @@ uploaded_file = st.sidebar.file_uploader(
 try:
     if uploaded_file is not None:
         df = pd.read_csv(uploaded_file)
-        st.sidebar.success("Dataset uploaded successfully!")
+       # st.sidebar.success("Dataset uploaded successfully!")
     else:
         df = pd.read_csv(DATA_PATH)
         st.sidebar.info("Using default sample dataset")
@@ -64,6 +64,10 @@ missing_columns = [
 if missing_columns:
     st.error(f"Missing columns: {missing_columns}")
     st.stop()
+
+if uploaded_file is not None:
+    st.sidebar.success("Dataset uploaded successfully!")
+
 
 # Data cleaning and validation
 df = df[required_columns].copy()
