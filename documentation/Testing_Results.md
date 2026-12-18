@@ -20,7 +20,7 @@ The objective of testing is to verify dataset quality, analytical accuracy, dash
 | TC10 | Analytical Calculations | Correct dashboard summary metrics | Passed |
 | TC11 | Invalid CSV Upload | Appropriate error message | Passed |
 | TC12 | Missing Data Handling | Missing data upload without crash | Passed |
-| TC13 | Duplicate Data Handling | Correct duplicate handling | Pending Confirmation |
+| TC13 | Duplicate Data Handling | Correct duplicate handling | Passed |
 ## 3. Dataset Validation
 
 - Total Records: 150

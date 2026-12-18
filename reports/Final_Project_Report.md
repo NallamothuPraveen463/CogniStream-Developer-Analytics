@@ -403,7 +403,7 @@ Testing is performed to examine the functionality of the analytical dashboard an
 | TC08 | Daily activity trends | Daily trend charts are displayed | Passed |
 | TC09 | CSV download | Analytical results are downloaded | Passed |
 | TC10 | Missing value handling | Missing values are handled appropriately | Pending Verification |
-| TC11 | Duplicate data handling | Duplicate records are handled appropriately | Pending Verification |
+| TC11 | Duplicate data handling | Duplicate records are handled appropriately | Passed |
 | TC12 | Invalid CSV upload | Appropriate error message is displayed | Pending Verification |
 
 The initial functional testing results are based on dashboard usage and screenshot collection. Additional data validation and error-handling tests are required before final submission.
